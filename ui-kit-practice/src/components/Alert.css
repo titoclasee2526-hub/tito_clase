@@ -38,3 +38,31 @@
   border-color: #dc3545;
   color: #721c24;
 }
+
+.alert {
+  position: relative;
+  padding: 12px 40px 12px 16px; /* espacio a la derecha para la X */
+  border-radius: 6px;
+  border: 1px solid transparent;
+}
+
+.alert-success { background: #e6f4ea; border-color: #34a853; color: #1e4620; }
+.alert-warning { background: #fff8e1; border-color: #fbbc04; color: #5f4b00; }
+.alert-error   { background: #fdecea; border-color: #d93025; color: #5f1410; }
+
+.alert-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.6;
+}
+
+.alert-close:hover {
+  opacity: 1;
+}
