@@ -12,6 +12,7 @@ function App() {
     <>
     <h1>Practica 03.02. Aislamiento de Componentes y </h1>
             <h1>Documentación con Storybook</h1>
+            <h3>Daniel Gonzalez Alonso</h3>
       <Prueba/>
     </>
   )

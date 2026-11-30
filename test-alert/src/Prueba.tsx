@@ -1,4 +1,5 @@
-import { Alert} from 'ui-components';
+import { Alert } from 'ui-kit-practice';
+import 'ui-kit-practice/style.css';
 export function Prueba(){
     return(
         <>

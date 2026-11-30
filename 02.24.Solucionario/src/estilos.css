@@ -1,0 +1,125 @@
+.app-contenedor {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.formulario-contenedor {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+}
+
+.formulario-grupo {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.formulario-input, .formulario-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.formulario-input {
+  flex: 1;
+}
+
+.formulario-boton {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.formulario-boton:hover {
+  background-color: #0056b3;
+}
+
+.formulario-error {
+  color: #dc3545;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.lista-equipos {
+  margin-top: 20px;
+}
+
+.equipos-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.equipo-contenedor {
+  padding: 15px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.equipo-operativo {
+  border-color: #28a745;
+}
+
+.equipo-averiado {
+  border-color: #dc3545;
+}
+
+.equipo-en-reparacion {
+  opacity: 0.5;
+  text-decoration: line-through;
+  background-color: #f8f9fa;
+}
+
+.equipo-estado {
+  font-weight: bold;
+  margin-right: 10px;
+  text-transform: uppercase;
+}
+
+.texto-operativo {
+  color: #28a745;
+}
+
+.texto-averiado {
+  color: #dc3545;
+}
+
+.equipo-acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-accion {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  background-color: #e9ecef;
+}
+
+.btn-accion:hover {
+  background-color: #ced4da;
+}
+
+.btn-eliminar {
+  background-color: #ffcccc;
+  color: #dc3545;
+}
+
+.btn-eliminar:hover {
+  background-color: #ff9999;
+}

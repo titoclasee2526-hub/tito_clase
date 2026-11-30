@@ -1,2 +1,2 @@
-export * from './Button';
-export * from './Alert';
+export * from './Button/Button';
+export * from './Alert/Alert';
