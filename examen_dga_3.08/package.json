@@ -29,8 +29,11 @@
     "react-dom": ">=19"
   },
   "dependencies": {
+    "date": "^2.0.6",
     "react": ">=19",
-    "react-dom": ">=19"
+    "react-dom": ">=19",
+    "to": "^0.2.9",
+    "up": "^1.0.2"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "5.6.0",
@@ -40,7 +43,6 @@
     "@storybook/addon-mcp": "^10.6.8",
     "@storybook/addon-vitest": "^10.6.8",
     "@storybook/react-vite": "^10.6.8",
-    "@storybook/test": "^8.6.15",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

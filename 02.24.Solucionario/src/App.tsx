@@ -1,7 +1,8 @@
 import { useState } from "react";
-import FormularioEquipoFIHG from "./components/FormularioEquipoDGA.tsx";
+import FormularioEquipoDGA from "./components/FormularioEquipoDGA.tsx";
 import EquipoItemFIHG from "./components/EquipoItemDGA.tsx";
 import "./estilos.css";
+import ServerCard from "./components/ServerCardDGA.tsx";
 
 // Define el tipo de datos para un equipo
 export interface EquipoType {
@@ -17,7 +18,7 @@ export default function App() {
     {
       id: crypto.randomUUID(),
       nombre:
-        "Portátil principal - Francisco Iván Herrera González DNI: 45456086J",
+        "Portátil principal - Daniel Gonzalez Alonso - DGA",
       estado: "operativo",
       enReparacion: false,
     },
@@ -49,9 +50,9 @@ export default function App() {
 
   return (
     <main className="app-contenedor">
-      <h1>Gestor de Inventario IT - FIHG</h1>
+      <h1>Gestor de Inventario IT - DGA</h1>
 
-      <FormularioEquipoFIHG onNuevoEquipo={agregarEquipo} />
+      <FormularioEquipoDGA onNuevoEquipo={agregarEquipo} />
 
       <section className="lista-equipos">
         <h2>Lista de Equipos</h2>
@@ -66,6 +67,7 @@ export default function App() {
           ))}
         </div>
       </section>
+      <ServerCard />
     </main>
   );
 }
