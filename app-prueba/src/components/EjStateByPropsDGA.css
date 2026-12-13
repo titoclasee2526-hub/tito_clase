@@ -1,0 +1,181 @@
+
+
+/* --- Contenedor Principal (Padre) --- */
+.padre-contenedor {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 25px;
+  font-family: system-ui, sans-serif;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+
+.cabecera-padre {
+  text-align: center;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+
+/* Rejilla de comunicación (Hijo A a la izquierda, Hijo B a la derecha) */
+.grid-comunicacion {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .grid-comunicacion {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* --- Componente HijoA (Captura / Formulario) --- */
+.card-hijo-a {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+
+.form-grupo {
+  margin-bottom: 12px;
+}
+
+
+.form-grupo label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #334155;
+}
+
+
+.form-input, .form-select {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+
+.btn-enviar {
+  width: 100%;
+  padding: 10px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+
+.btn-enviar:hover { opacity: 0.9; }
+
+
+/* --- Componente HijoB (Visualizador de Lista) --- */
+.card-hijo-b {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+
+.lista-registros {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+
+.item-registro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background-color: #f1f5f9;
+  border-radius: 6px;
+  border-left: 4px solid #94a3b8;
+}
+
+
+.badge-rol {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+
+.btn-eliminar {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+
+/* Temas según Inicial */
+.tema-violeta .btn-enviar { background-color: #8b5cf6; }
+.tema-violeta .item-registro { border-left-color: #8b5cf6; }
+
+
+.tema-azul .btn-enviar { background-color: #3b82f6; }
+.tema-azul .item-registro { border-left-color: #3b82f6; }
+
+
+.tema-verde .btn-enviar { background-color: #10b981; }
+.tema-verde .item-registro { border-left-color: #10b981; }
+
+
+
+.acciones-registro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-activo,
+.badge-inactivo {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.badge-activo { background-color: #dcfce7; color: #15803d; }
+.badge-inactivo { background-color: #fee2e2; color: #b91c1c; }
+
+.resumen-metricas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.metrica {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.metrica-activos { background-color: #dcfce7; color: #15803d; }
+.metrica-inactivos { background-color: #fee2e2; color: #b91c1c; }

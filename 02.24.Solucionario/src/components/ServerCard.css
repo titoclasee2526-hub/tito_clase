@@ -87,3 +87,134 @@
   font-weight: bold;
   color: #007bff; /* Azul corporativo alineado con formulario-boton */
 }
+.status-text.online {
+  background-color: #f0fdf4;
+  color: #28a745;
+  border: 1px solid #c3e6cb;
+}
+
+.status-text.offline {
+  background-color: #fef2f2;
+  color: #dc3545;
+  border: 1px solid #f5c6cb;
+}
+
+.status-text.maintenance {
+  background-color: #fff7ed;
+  color: #fd7e14;
+  border: 1px solid #ffd8a8;
+}
+
+/* Paso 5: botón de alerta */
+.btn-warning {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #f8d25e;
+  color: #333;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+/*
+.btn-warning:hover {
+  background-color: #e0a800;
+}*/
+
+.mensaje-error {
+  color: #dc3545;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.mensaje-confirmacion {
+  color: #28a745;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-warning:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.panel-servidores {
+  margin-top: 30px;
+}
+
+.panel-cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.buscador {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.filtros-barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-filtro {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  color: #333;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-filtro:hover {
+  background-color: #e9ecef;
+}
+
+.btn-filtro.activo {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+/* Cuadrícula fluida: escritorio a móvil sin media queries */
+.servers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.empty-state {
+  padding: 24px;
+  text-align: center;
+  color: #666;
+  background-color: #f9f9f9;
+  border: 1px dashed #ccc;
+  border-radius: 5px;
+}
+
+/* Extras de la tarjeta */
+.alert-message {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #856404;
+}
+
+.btn-eliminar {
+  margin-top: 10px;
+  margin-left: 8px;
+  padding: 8px 12px;
+  background-color: #f8d7da;
+  color: #dc3545;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}

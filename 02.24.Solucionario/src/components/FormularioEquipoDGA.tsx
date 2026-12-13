@@ -7,7 +7,7 @@ interface FormularioEquipoProps {
   onNuevoEquipo: (equipo: EquipoType) => void;
 }
 
-export default function FormularioEquipoFIHG({
+export default function FormularioEquipoDGA({
   onNuevoEquipo,
 }: FormularioEquipoProps) {
   // Estado local para manejar los campos del formulario y el error
