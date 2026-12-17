@@ -1,0 +1,12 @@
+
+[
+  {
+    "id": 1,
+    "titulo": "Caída de VPN corporativa en sede norte",
+    "categoria": "red",
+    "severidad": "alta",
+    "resuelta": false,
+    "horasInvertidas": 4.5,
+    "costeEstimado": 270
+  }
+]
